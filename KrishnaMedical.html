@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Medical Hall</title>
+    <link rel="stylesheet" href="KrishnaMedicals.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head> 
+<body>
+  
+<header>
+    <h1><i class="fa-solid fa-hand-holding-medical" style="color: green;"></i>KRISHNA MEDICAL HALL</h1>
+    <img src="KrishnaLogo.png" class="logo"/>
+    <nav>
+        <a href="#Home" onclick="showSection('home')"><i class="fa-solid fa-house"></i>Home  |</a>
+        <a href="#about" onclick="showSection('about')"><i class="fa-solid fa-eject"></i>About  |</a>
+        <a href="#address" onclick="showSection('login')"><i class="fa-solid fa-location-dot"></i>Address|</a>
+        <a href="#Login" onclick="showSection('add')"><i class="fa-solid fa-user"></i>Login/User  |</a>
+    </nav>
+</header>
+<section class="hero-section">
+    <div class="overlay">
+        <h2>Welcome to Krishna Medical Hall </h2>
+        <p>Trusted pharmacy for your daily health needs. </p>
+    </div>
+</section>
+
+<section id="Home" class="info-section">
+<div class="center_div">
+    <div class="left_div">
+        <h2>Your trusted <br> local pharmacy</h2>
+        <p>Providing quality healthcare <br> product and services.</p>
+        <h3>Owner This store:- </h3>
+        <div class="ownerName">Krishna Mishra</div>
+    </div>
+    <div class="right_div">
+        <img src="KMedical.png">
+    </div>
+</div>
+<div class="Right_section">
+      <h3>Order Medicine</h3>
+      <input id="InputBox" type="text" placeholder="Enter a name">
+      
+      <input id="InputBox" type="number" placeholder="Enter Mob No">
+
+      <input id="InputBox" type="text" placeholder="Enter a Medicine name">
+      <button class="btnGM">Order Now! </button>
+    </div>
+</section>
+
+<!-- About Section -->
+
+<section id="about" class="about-section">
+  <div class="about-content">
+    <h2>About Krishna Medical Hall</h2>
+    <p>
+      Krishna Medical Hall was established in 2015 with the aim of delivering quality and affordable healthcare products to our neighborhood in Veerpur, Deoria.
+    </p>
+    
+    <p>
+      With over 8 years of experience, we are committed to ensuring the availability of genuine and trusted medicines. Our mission is to promote a healthier lifestyle by making medical support accessible and convenient.
+    </p>
+
+    <h3>Why Choose Us?</h3>
+    <ul>
+      <li><i style="color: rgb(21, 255, 21)" class="fa-solid fa-check"></i>Certified & Experienced Pharmacists</li>
+      <li><i style="color: rgb(21, 255, 21)"class="fa-solid fa-check"></i></i> Genuine Medicines from Top Brands</li>
+      <li><i style="color: rgb(21, 255, 21)" class="fa-solid fa-check"></i></i> Quick & Free Delivery Within 5 km</li>
+      <li><i style="color: rgb(21, 255, 21)"class="fa-solid fa-check"></i></i> Friendly Customer Support</li>
+    </ul>
+
+    <h3>Our Products Include:</h3>
+    <p>
+      Allopathy | Ayurveda | Herbal Supplements | OTC Products | Baby Care | Personal Hygiene | Surgical Items
+    </p>
+
+    <h3>Licensed & Verified:</h3>
+    <p>
+      We operate under valid medical licenses and strictly follow government guidelines for dispensing medicines.
+    </p>
+  </div>
+</section>
+<!-- Address Section -->
+
+<section id="address" class="address-section">
+  <div class="address-content">
+    <h2>📍 Our Address</h2>
+
+    <p><strong>Krishna Medical Hall</strong></p>
+    <p>Sakri Road, Kanthudih, Post: Kanthudih,</p>
+    <p>District: Darbhanga, Bihar – 847201</p>
+
+    <p><strong> Phone:</strong> +91 98XXXXXX78</p>
+    <p><strong>Email:</strong> krishnamedicalhall@gmail.com</p>
+
+    <p><strong>Delivery Available in:</strong> Sakri, Benipur, Manigacchi, and Darbhanga Areas (up to 25 km radius)</p>
+
+    <p><strong>Timings:</strong> Open All Days – 9:00 AM to 9:00 PM</p>
+
+   <a href="https://www.google.com/maps/place/Krishna+Medical+Hall/@26.0919629,86.1158747,17z/data=!4m14!1m7!3m6!1s0x39eddbb09b69c35b:0x5b7d1ad179a89fb7!2sKrishna+Medical+Hall!8m2!3d26.0919629!4d86.1184496!16s%2Fg%2F11sjztbphr!3m5!1s0x39eddbb09b69c35b:0x5b7d1ad179a89fb7!8m2!3d26.0919629!4d86.1184496!16s%2Fg%2F11sjztbphr?entry=ttu&g_ep=EgoyMDI1MDgwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+  <img src="KMedicalMap.png" alt="Open Location" style="width:130px; height:120px; cursor:pointer;">
+   <span style="margin-bottom: 10px;">Google Maps</span>
+</a>
+
+  </div>
+</section>
+
+<section id="Login">
+<div  class="container">
+  <div class="main">
+    <h3>USER LOGIN</h3>
+    <input type="text" placeholder="Enter a username">
+    <br>
+    <input type="password" placeholder="Enter a password">
+    <br>
+    <button>Log in</button>
+  </div>
+</div>
+</section>
+
+
+<footer>
+  <section id="Footer">
+    <div class="All_div_include">
+      <div class="combine">
+    <div class="first_div">
+      <h4>Company</h4>
+      <ul ">
+        <li>About us</li>
+        <li>Careers</li>
+        <li>Blog</li>
+        <li>Partner with PharmEasy</li>
+        <li>Sell at PharmEasy</li>
+      </ul>
+    </div>
+    <div class="second_div">
+      <h4>Our Services</h4>
+      <ul ">
+        <li>Order Medicine</li>
+        <li>Healthcare Products</li>
+        <li>Lab Tests</li>
+        <li>Find Nearest Collection Centre</li>
+      </ul>
+    </div>
+    </div>
+    <div class="third_div">
+      <h4>Featured categories</h4>
+      <ul>
+        <li>Must Haves</li>
+        <li>Diabetes Essentials</li>
+        <li>Vitamin & Supplements</li>
+        <li>Monsoon Store</li>
+        <li>Heart Care</li>
+        <li>Ayurvedic Care</li>
+        <li>Sports Nutrition</li>
+        <li>Skin Care</li>
+        <li>Mobility & Elderly Care</li>
+        <li>Health Food and Drinks</li>
+        <li>Mother and Baby Care</li>
+        <li>Personal Care</li>
+        <li>Sexual Wellness</li>
+        <li>Health Concerns</li>
+        <li>Healthcare Devices</li>
+        <li>Explore More</li>
+      </ul>
+    </div>
+    <div class="head">
+    <div class="fourth_div">
+      <h4>Need Help</h4>
+      <ul>
+        <li>Browse All Medicines</li>
+        <li>Browse All Molecules</li>
+        <li>Browse All Cities</li>
+        <li>Browse All Areas</li>
+        <li>Browse All Stores</li>
+        <li>FAQs</li>
+      </ul>
+    </div>
+    <div class="fifth_div">
+      <h4>Policy info</h4>
+      <ul ">
+        <li>Editorial Policy</li>
+        <li>Privacy Policy</li>
+        <li>Vulnerability Disclosure Policy</li>
+        <li>Terms and Condition</li>
+        <li>Customer Support Policy</li>
+        <li>Return Policy</li>
+        <li>Smartbuy Policy</li>
+      </ul>
+
+    </div>
+    </div>
+    <div class="follow">
+      <h3>Follow Us On</h3>
+      <a href="https://www.instagram.com/krishanmishra1995?utm_source=ig_web_button_share_sheet&igsh=eDJtemp3dDdlZHNo" <i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com/profile.php?id=100005943101785"<i class="fa-brands fa-facebook"></i></i></a>
+      <a href="https://www.youtube.com/@hightech8050"<i class="fa-brands fa-youtube"></i></a>
+      <a href=" https://x.com/gm085913"<i class="fa-brands fa-twitter"></i></a>
+    </div>
+
+  </section>
+</footer>
+
+<script src="krishnamedical.js"></script>
+</body>
+</html>
+
+
